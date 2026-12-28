@@ -1,0 +1,22 @@
+EventTrigger_02.png
+size:1024,128
+filter:Linear,Linear
+scale:0.2
+Group 1
+bounds:253,30,134,89
+Layer 762
+bounds:2,13,122,106
+Layer 763
+bounds:389,34,85,134
+rotate:90
+Layer 768
+bounds:525,18,119,101
+Layer 769
+bounds:126,18,125,101
+Layer 773
+bounds:646,83,65,36
+Layer-773_1
+bounds:646,52,28,29
+Layer-773_2
+bounds:2,2,9,27
+rotate:90

@@ -1,0 +1,30 @@
+{
+  "duplicate_ids": [],
+  "entries": [
+    {
+      "id": 11868823552,
+      "key": "MainFont",
+      "metadata_items": []
+    },
+    {
+      "id": 7374491344896,
+      "key": "DefaultMat",
+      "metadata_items": []
+    },
+    {
+      "id": 7463796465664,
+      "key": "OutlineMat",
+      "metadata_items": []
+    },
+    {
+      "id": 7560999460864,
+      "key": "OutlineYellowMat",
+      "metadata_items": []
+    }
+  ],
+  "entry_count": 4,
+  "name": "FontTable Shared Data",
+  "path_id": -6790532528067903338,
+  "table_collection_guid": "1754c25159fc746c6932712efac2f223",
+  "table_collection_name": "FontTable"
+}

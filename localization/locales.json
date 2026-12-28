@@ -1,0 +1,76 @@
+{
+  "locales": [
+    {
+      "locale": "de",
+      "locale_name": "German (de)",
+      "name": "German (de)",
+      "path_id": 1580169829084387555,
+      "sort_order": 10000,
+      "source_bundle": "localization-locales_assets_all.bundle"
+    },
+    {
+      "locale": "en",
+      "locale_name": "English (en)",
+      "name": "English (en)",
+      "path_id": -1541113352310398001,
+      "sort_order": 10000,
+      "source_bundle": "localization-locales_assets_all.bundle"
+    },
+    {
+      "locale": "es",
+      "locale_name": "Spanish (es)",
+      "name": "Spanish (es)",
+      "path_id": 8641108160056875471,
+      "sort_order": 10000,
+      "source_bundle": "localization-locales_assets_all.bundle"
+    },
+    {
+      "locale": "fr",
+      "locale_name": "French (fr)",
+      "name": "French (fr)",
+      "path_id": 5247079230849350133,
+      "sort_order": 10000,
+      "source_bundle": "localization-locales_assets_all.bundle"
+    },
+    {
+      "locale": "ja",
+      "locale_name": "Japanese (ja)",
+      "name": "Japanese (ja)",
+      "path_id": -1830570407892813324,
+      "sort_order": 10000,
+      "source_bundle": "localization-locales_assets_all.bundle"
+    },
+    {
+      "locale": "ko",
+      "locale_name": "Korean (ko)",
+      "name": "Korean (ko)",
+      "path_id": 6540567619417933801,
+      "sort_order": 10000,
+      "source_bundle": "localization-locales_assets_all.bundle"
+    },
+    {
+      "locale": "th",
+      "locale_name": "Thai (th)",
+      "name": "Thai (th)",
+      "path_id": 537467037612433656,
+      "sort_order": 10000,
+      "source_bundle": "localization-locales_assets_all.bundle"
+    },
+    {
+      "locale": "vi",
+      "locale_name": "Vietnamese (vi)",
+      "name": "Vietnamese (vi)",
+      "path_id": 4615882677723659264,
+      "sort_order": 10000,
+      "source_bundle": "localization-locales_assets_all.bundle"
+    },
+    {
+      "locale": "zh-TW",
+      "locale_name": "Chinese (Traditional) (zh-TW)",
+      "name": "Chinese (Traditional) (zh-TW)",
+      "path_id": -3780946580471214287,
+      "sort_order": 10000,
+      "source_bundle": "localization-locales_assets_all.bundle"
+    }
+  ]
+}

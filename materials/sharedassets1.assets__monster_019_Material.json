@@ -1,0 +1,10 @@
+{
+  "container_paths": [],
+  "name": "monster_019_Material",
+  "path_id": 271,
+  "saved_properties": "UnityPropertySheet(m_Colors=[('_FillColor', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_OutlineColor', ColorRGBA(r=1.0, g=1.0, b=0.0, a=1.0))], m_Floats=[('_Cutoff', 0.10000000149011612), ('_Fill', 0.0), ('_FillPhase', 0.0), ('_OutlineMipLevel', 0.0), ('_OutlineOpaqueAlpha', 1.0), ('_OutlineReferenceTexWidth', 1024.0), ('_OutlineSmoothness', 1.0), ('_OutlineWidth', 3.0), ('_StencilComp', 8.0), ('_StencilRef', 1.0), ('_StraightAlphaInput', 1.0), ('_ThresholdEnd', 0.25), ('_Use8Neighbourhood', 1.0), ('_UseScreenSpaceOutlineWidth', 0.0)], m_TexEnvs=[('_MainTex', UnityTexEnv(m_Offset=Vector2f(0.0, 0.0), m_Scale=Vector2f(1.0, 1.0), m_Texture=PPtr(m_FileID=0, m_PathID=413, assetsfile=<SerializedFile>)))], m_Ints=[])",
+  "shader": {
+    "file_id": 620,
+    "path_id": 1
+  }
+}

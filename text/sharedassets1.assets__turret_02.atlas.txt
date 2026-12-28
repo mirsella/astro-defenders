@@ -1,0 +1,17 @@
+turret_02.png
+size:1024,256
+filter:Linear,Linear
+barrel
+bounds:632,163,93,81
+body
+bounds:2,2,113,142
+case
+bounds:632,128,45,33
+die_3
+bounds:2,146,98,418
+rotate:90
+fire
+bounds:117,67,93,77
+head
+bounds:422,52,192,208
+rotate:90

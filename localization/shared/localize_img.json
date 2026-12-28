@@ -1,0 +1,20 @@
+{
+  "duplicate_ids": [],
+  "entries": [
+    {
+      "id": 337069989888,
+      "key": "TitleImg",
+      "metadata_items": []
+    },
+    {
+      "id": 41431877846818816,
+      "key": "CommunityImg",
+      "metadata_items": []
+    }
+  ],
+  "entry_count": 2,
+  "name": "LocalizeImg Shared Data",
+  "path_id": -9174716301291215819,
+  "table_collection_guid": "9f36afabc9bbf494696db323b7d7aba9",
+  "table_collection_name": "LocalizeImg"
+}

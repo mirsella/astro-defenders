@@ -1,0 +1,63 @@
+{
+  "locale": "th",
+  "source_bundle": "localization-asset-tables-thai(th)_assets_all.bundle",
+  "table_count": 2,
+  "tables": [
+    {
+      "entries": [
+        {
+          "id": 11868823552,
+          "key": "MainFont",
+          "localized": "9eebdbf63c0464c6fb854b9325ae73f2",
+          "metadata_items": []
+        },
+        {
+          "id": 7374491344896,
+          "key": "DefaultMat",
+          "localized": "9eebdbf63c0464c6fb854b9325ae73f2[NotoSansKR-Bold SDF Material]",
+          "metadata_items": []
+        },
+        {
+          "id": 7463796465664,
+          "key": "OutlineMat",
+          "localized": "29e1dc05b3a8043aa8166bb642d2899b",
+          "metadata_items": []
+        },
+        {
+          "id": 7560999460864,
+          "key": "OutlineYellowMat",
+          "localized": "d0c0681b8032e4ba6a2c7fe9c4a39962",
+          "metadata_items": []
+        }
+      ],
+      "entry_count": 4,
+      "missing_shared_ids": [],
+      "name": "FontTable_th",
+      "path_id": -7743853594007423271,
+      "shared_table": "FontTable Shared Data",
+      "unused_shared_ids": []
+    },
+    {
+      "entries": [
+        {
+          "id": 337069989888,
+          "key": "TitleImg",
+          "localized": "b492da1810f6142118e3e3290ae84a32[title_logo_EN]",
+          "metadata_items": []
+        },
+        {
+          "id": 41431877846818816,
+          "key": "CommunityImg",
+          "localized": "b81e2f2cad311c042ad45911e11f7f3b[UI_IDiscord]",
+          "metadata_items": []
+        }
+      ],
+      "entry_count": 2,
+      "missing_shared_ids": [],
+      "name": "LocalizeImg_th",
+      "path_id": -1999135804661570265,
+      "shared_table": "LocalizeImg Shared Data",
+      "unused_shared_ids": []
+    }
+  ]
+}

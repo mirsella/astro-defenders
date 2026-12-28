@@ -1,0 +1,11 @@
+monster_033.png
+size:128,64
+filter:Linear,Linear
+scale:0.5
+mini_1
+bounds:84,4,36,31
+mini_2
+bounds:2,2,42,33
+mini_3
+bounds:46,2,33,36
+rotate:90

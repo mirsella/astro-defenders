@@ -1,0 +1,14 @@
+{
+  "asset_file": "sharedassets1.assets",
+  "name": "Weapon",
+  "object_type": "SpriteAtlas",
+  "path_id": 27290,
+  "typetree": {
+    "m_IsVariant": false,
+    "m_Name": "Weapon",
+    "m_PackedSpriteNamesToIndex": [],
+    "m_PackedSprites": [],
+    "m_RenderDataMap": [],
+    "m_Tag": "Weapon"
+  }
+}

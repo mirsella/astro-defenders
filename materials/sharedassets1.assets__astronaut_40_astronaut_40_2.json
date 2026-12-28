@@ -1,0 +1,10 @@
+{
+  "container_paths": [],
+  "name": "astronaut_40_astronaut_40_2",
+  "path_id": 164,
+  "saved_properties": "UnityPropertySheet(m_Colors=[('_OutlineColor', ColorRGBA(r=1.0, g=1.0, b=0.0, a=1.0))], m_Floats=[('_Cutoff', 0.10000000149011612), ('_Fill', 0.0), ('_OutlineMipLevel', 0.0), ('_OutlineOpaqueAlpha', 1.0), ('_OutlineReferenceTexWidth', 1024.0), ('_OutlineSmoothness', 1.0), ('_OutlineWidth', 3.0), ('_StencilComp', 8.0), ('_StencilRef', 1.0), ('_StraightAlphaInput', 1.0), ('_ThresholdEnd', 0.25), ('_Use8Neighbourhood', 1.0), ('_UseScreenSpaceOutlineWidth', 0.0)], m_TexEnvs=[('_MainTex', UnityTexEnv(m_Offset=Vector2f(0.0, 0.0), m_Scale=Vector2f(1.0, 1.0), m_Texture=PPtr(m_FileID=0, m_PathID=611, assetsfile=<SerializedFile>)))], m_Ints=[])",
+  "shader": {
+    "file_id": 1,
+    "path_id": 11
+  }
+}

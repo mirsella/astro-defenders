@@ -1,0 +1,154 @@
+{
+  "addressables_root": "/home/mirsella/dev/apks/apps/astro-defenders/work/source/com.playhardlab.defenders/assets/aa/Android",
+  "asset_table_count": 9,
+  "failures": [],
+  "files": [
+    {
+      "path": "localization/asset_tables/de.json",
+      "sha256": "bf8576eaea818bccb1fe822ef645dcdcb31182477131325e8155497d9d5cb2d9",
+      "size": 1724
+    },
+    {
+      "path": "localization/asset_tables/en.json",
+      "sha256": "44366664a0ea0f514c871ad4e5ce76a6b2820d0d365fbb0e19465675a2a157b9",
+      "size": 1726
+    },
+    {
+      "path": "localization/asset_tables/es.json",
+      "sha256": "35640d9897f828d14505d2fc35e5c793708e4aae93c4fec7f15d7c67bc530da3",
+      "size": 1725
+    },
+    {
+      "path": "localization/asset_tables/fr.json",
+      "sha256": "48c44fcf96181b9ba725a0e8964b278f15d901c090a735bc9bf4ab33f355ff30",
+      "size": 1723
+    },
+    {
+      "path": "localization/asset_tables/ja.json",
+      "sha256": "a2f9a477ee2512898de893903cd7d89b4b85fb7be998ab28b635227825b4d2c2",
+      "size": 1726
+    },
+    {
+      "path": "localization/asset_tables/ko.json",
+      "sha256": "3d7cba80f383b451e65f27f331dedb744ef8dec7124c52a113354d0e4b7b2c7b",
+      "size": 1726
+    },
+    {
+      "path": "localization/asset_tables/th.json",
+      "sha256": "2a97db2b7bfd201eebc52349c355df547e972ab89d397c76cb51b2c8e57ad13a",
+      "size": 1723
+    },
+    {
+      "path": "localization/asset_tables/vi.json",
+      "sha256": "330abf104a056a039ef5af47d552a3bcd281d3d7746731db7015eb1af4d30b1b",
+      "size": 1727
+    },
+    {
+      "path": "localization/asset_tables/zh-TW.json",
+      "sha256": "178a8bd1210cf4f84923a2f54904b7eba4c3799faf7592546bd2587605819894",
+      "size": 1748
+    },
+    {
+      "path": "localization/locales.json",
+      "sha256": "c89ca3d5c68aee06cc28bcd1c65e14632c5d82f6b62cd0899228fe5ccedb4d01",
+      "size": 2136
+    },
+    {
+      "path": "localization/shared/font_table.json",
+      "sha256": "95a01c2964d0491a3996b9cfc28010cb9ba6053c04273f4dec68e3e9525a1354",
+      "size": 616
+    },
+    {
+      "path": "localization/shared/localize_img.json",
+      "sha256": "a3b37a00b3a756dcbc39c6aca86a74ad39c54b4544cbf32ab4e7d38a8b973bbb",
+      "size": 433
+    },
+    {
+      "path": "localization/shared/localize_table.json",
+      "sha256": "ea74b6b4d0c5c126a54cc085f6de492fba17565ae31b92386baf656ba726ffb3",
+      "size": 306401
+    },
+    {
+      "path": "localization/string_tables/de.json",
+      "sha256": "04b2641e2b348e6e8896be00cb44a0d83ed183c4cfc544cf930c419ece7542de",
+      "size": 484793
+    },
+    {
+      "path": "localization/string_tables/en.json",
+      "sha256": "0785fb1f6c8a642b40ca546296c4cd4f913248004851dc2447dac8162a5b68d3",
+      "size": 484989
+    },
+    {
+      "path": "localization/string_tables/es.json",
+      "sha256": "5fdf0064077ce597bb4a9133ad63895d547080622af63d56b862b95e728c5ae3",
+      "size": 486069
+    },
+    {
+      "path": "localization/string_tables/fr.json",
+      "sha256": "b5d211ed4a492e2d29257064497fc4d99b86c324feafeb48a492167dc9ccdb63",
+      "size": 491889
+    },
+    {
+      "path": "localization/string_tables/ja.json",
+      "sha256": "9850c9253fc45a183e492e8979992e740639760dc8ee7fbb9a6c17e93eb0a332",
+      "size": 520699
+    },
+    {
+      "path": "localization/string_tables/ko.json",
+      "sha256": "51bfcacf16d6726e3e04c45350c658c37ab3055a512d4e70e55dc2ab3861ddbe",
+      "size": 508169
+    },
+    {
+      "path": "localization/string_tables/th.json",
+      "sha256": "85aaf5c1a27f5d6f1248af8f8638b9c09d05edcf320544ff707623d8f7236d04",
+      "size": 663806
+    },
+    {
+      "path": "localization/string_tables/vi.json",
+      "sha256": "33d9f56cf1f61f9e288da5a98871ebba942eb548d57a6f34a859e19c70c23cfa",
+      "size": 499911
+    },
+    {
+      "path": "localization/string_tables/zh-TW.json",
+      "sha256": "cc7ae51ab542bf7d5227b1a8ad6efe1f9981540524035416846f968d07de2f41",
+      "size": 480682
+    }
+  ],
+  "format_version": 1,
+  "locale_definition_count": 9,
+  "missing_shared_ids_by_locale": {
+    "en": 32,
+    "ja": 29,
+    "th": 29,
+    "zh-TW": 29
+  },
+  "shared_table_counts": {
+    "FontTable Shared Data": 4,
+    "LocalizeImg Shared Data": 2,
+    "LocalizeTable Shared Data": 3004
+  },
+  "source_root": "/home/mirsella/dev/apks/apps/astro-defenders/work/source/com.playhardlab.defenders",
+  "string_entry_counts": {
+    "de": 2891,
+    "en": 3023,
+    "es": 2891,
+    "fr": 2891,
+    "ja": 3002,
+    "ko": 3003,
+    "th": 3016,
+    "vi": 2891,
+    "zh-TW": 3002
+  },
+  "string_entry_total": 26610,
+  "string_table_count": 9,
+  "unused_shared_ids_by_locale": {
+    "de": 112,
+    "en": 12,
+    "es": 112,
+    "fr": 112,
+    "ja": 30,
+    "th": 16,
+    "vi": 112,
+    "zh-TW": 30
+  }
+}

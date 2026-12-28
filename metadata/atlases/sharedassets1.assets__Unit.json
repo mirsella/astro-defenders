@@ -1,0 +1,14 @@
+{
+  "asset_file": "sharedassets1.assets",
+  "name": "Unit",
+  "object_type": "SpriteAtlas",
+  "path_id": 27287,
+  "typetree": {
+    "m_IsVariant": false,
+    "m_Name": "Unit",
+    "m_PackedSpriteNamesToIndex": [],
+    "m_PackedSprites": [],
+    "m_RenderDataMap": [],
+    "m_Tag": "Unit"
+  }
+}

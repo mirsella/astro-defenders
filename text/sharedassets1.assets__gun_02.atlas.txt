@@ -1,0 +1,6 @@
+gun_02.png
+size:256,128
+filter:Linear,Linear
+01
+bounds:2,2,166,120
+offsets:1,1,169,122

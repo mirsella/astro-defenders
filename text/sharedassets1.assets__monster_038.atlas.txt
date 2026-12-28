@@ -1,0 +1,39 @@
+monster_038.png
+size:512,256
+filter:Linear,Linear
+scale:0.4
+Layer 1
+bounds:329,2,62,58
+rotate:90
+Layer 2
+bounds:337,66,82,66
+Layer 3
+bounds:232,55,91,63
+Layer 4
+bounds:433,149,105,53
+offsets:3,0,108,53
+rotate:90
+Layer 5
+bounds:232,30,95,23
+Layer 6
+bounds:232,8,87,20
+offsets:2,7,89,27
+body
+bounds:2,92,176,162
+body1
+bounds:337,134,94,120
+eye
+bounds:488,169,85,22
+rotate:90
+head
+bounds:180,120,155,134
+mouth1
+bounds:2,3,114,87
+mouth2
+bounds:118,4,112,86
+spike1
+bounds:389,6,50,58
+spike2
+bounds:421,74,72,58
+spike3
+bounds:441,26,30,46

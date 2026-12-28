@@ -1,0 +1,213 @@
+{
+  "asset_file": "9116ea69a96dc4528ac97b6427328d5a",
+  "name": "UI_ProgressBar",
+  "object_type": "SpriteAtlas",
+  "path_id": 2,
+  "typetree": {
+    "m_IsVariant": false,
+    "m_Name": "UI_ProgressBar",
+    "m_PackedSpriteNamesToIndex": [
+      "UI_Prog01BG",
+      "UI_Prog02BG",
+      "UI_Prog01",
+      "UI_Prog02"
+    ],
+    "m_PackedSprites": [
+      {
+        "m_FileID": 1,
+        "m_PathID": 1
+      },
+      {
+        "m_FileID": 2,
+        "m_PathID": 1
+      },
+      {
+        "m_FileID": 3,
+        "m_PathID": 1
+      },
+      {
+        "m_FileID": 4,
+        "m_PathID": 1
+      }
+    ],
+    "m_RenderDataMap": [
+      [
+        [
+          {
+            "data[0]": 2020418032,
+            "data[1]": 1321154660,
+            "data[2]": 4091598514,
+            "data[3]": 2989139506
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 0.0,
+            "y": 88.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": 1
+          },
+          "textureRect": {
+            "height": 60.0,
+            "width": 360.0,
+            "x": 0.0,
+            "y": 88.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 118.0,
+            "x": 100.0,
+            "y": 180.0,
+            "z": 100.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 2729394114,
+            "data[1]": 1088791386,
+            "data[2]": 1731811257,
+            "data[3]": 1437824484
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": 1
+          },
+          "textureRect": {
+            "height": 46.0,
+            "width": 740.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 23.0,
+            "x": 100.0,
+            "y": 370.0,
+            "z": 100.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 3848138563,
+            "data[1]": 1120753925,
+            "data[2]": 3433438373,
+            "data[3]": 1025481841
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 360.0,
+            "y": 86.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": 1
+          },
+          "textureRect": {
+            "height": 55.897369384765625,
+            "width": 355.8973388671875,
+            "x": 362.05133056640625,
+            "y": 88.05131530761719
+          },
+          "textureRectOffset": {
+            "x": 2.051316738128662,
+            "y": 2.051316738128662
+          },
+          "uvTransform": {
+            "w": 116.0,
+            "x": 100.0,
+            "y": 540.0,
+            "z": 100.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 4073326683,
+            "data[1]": 1234901664,
+            "data[2]": 453470361,
+            "data[3]": 591603450
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": -5.0,
+            "y": 44.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": 1
+          },
+          "textureRect": {
+            "height": 35.847755432128906,
+            "width": 729.8477783203125,
+            "x": 0.07612037658691406,
+            "y": 49.07611846923828
+          },
+          "textureRectOffset": {
+            "x": 5.076120376586914,
+            "y": 5.076120376586914
+          },
+          "uvTransform": {
+            "w": 67.0,
+            "x": 100.0,
+            "y": 365.0,
+            "z": 100.0
+          }
+        }
+      ]
+    ],
+    "m_Tag": "UI_ProgressBar"
+  }
+}

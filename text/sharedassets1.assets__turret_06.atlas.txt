@@ -1,0 +1,15 @@
+turret_06.png
+size:256,128
+filter:Linear,Linear
+scale:0.2
+Body
+bounds:82,4,28,113
+rotate:90
+Bottom_01
+bounds:145,82,98,44
+Bottom_02
+bounds:2,2,78,30
+Head
+bounds:2,34,141,92
+Thorn
+bounds:145,61,19,19

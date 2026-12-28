@@ -1,0 +1,26 @@
+monster_037.png
+size:512,128
+filter:Linear,Linear
+scale:0.4
+Layer 2
+bounds:399,68,62,58
+Layer 3
+bounds:315,60,82,66
+Layer 4
+bounds:222,63,91,63
+Layer 5
+bounds:112,73,108,53
+Layer 6
+bounds:2,11,95,23
+Layer 7
+bounds:112,44,89,27
+body
+bounds:2,36,108,90
+body1
+bounds:463,67,45,59
+eye
+bounds:267,47,43,14
+eye1
+bounds:267,33,42,12
+head
+bounds:203,2,62,56

@@ -1,0 +1,18 @@
+{
+  "asset_file": "201f4e98348e7304496e0d76bb7ca8ca",
+  "name": "",
+  "object_type": "MonoBehaviour",
+  "path_id": 690,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 75
+    },
+    "m_Name": "",
+    "m_Script": {
+      "m_FileID": 1,
+      "m_PathID": 4151
+    }
+  }
+}

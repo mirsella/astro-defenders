@@ -1,0 +1,10 @@
+{
+  "container_paths": [],
+  "name": "Fx_m_FireCracker_01",
+  "path_id": 320,
+  "saved_properties": "UnityPropertySheet(m_Colors=[('_Color', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_Flip', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_RendererColor', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0))], m_Floats=[('_EnableExternalAlpha', 0.0), ('_QueueControl', 0.0), ('_QueueOffset', 0.0), ('_XRMotionVectorsPass', 1.0)], m_TexEnvs=[('_MainTex', UnityTexEnv(m_Offset=Vector2f(0.0, 0.0), m_Scale=Vector2f(1.0, 1.0), m_Texture=PPtr(m_FileID=0, m_PathID=523, assetsfile=<SerializedFile>)))], m_Ints=[])",
+  "shader": {
+    "file_id": 3,
+    "path_id": 9
+  }
+}

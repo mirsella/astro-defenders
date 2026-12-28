@@ -1,0 +1,142 @@
+{
+  "classes": {
+    "BaseEffect": {
+      "assembly_names": [
+        "Assembly-CSharp"
+      ],
+      "object_count": 461,
+      "raw_size_max": 44,
+      "raw_size_min": 44,
+      "serialized_field_names": [
+        "m_Enabled",
+        "m_GameObject",
+        "m_Name",
+        "m_Script"
+      ],
+      "status_counts": {
+        "raw+base-typetree": 461
+      }
+    },
+    "HiveActor": {
+      "assembly_names": [
+        "Assembly-CSharp"
+      ],
+      "object_count": 167,
+      "raw_size_max": 68,
+      "raw_size_min": 68,
+      "serialized_field_names": [
+        "m_Enabled",
+        "m_GameObject",
+        "m_Name",
+        "m_Script"
+      ],
+      "status_counts": {
+        "raw+base-typetree": 167
+      }
+    },
+    "PlanetMap": {
+      "assembly_names": [
+        "Assembly-CSharp"
+      ],
+      "object_count": 166,
+      "raw_size_max": 328,
+      "raw_size_min": 148,
+      "serialized_field_names": [
+        "m_Enabled",
+        "m_GameObject",
+        "m_Name",
+        "m_Script"
+      ],
+      "status_counts": {
+        "raw+base-typetree": 166
+      }
+    },
+    "SkeletonAnimation": {
+      "assembly_names": [
+        "spine-unity"
+      ],
+      "object_count": 499,
+      "raw_size_max": 192,
+      "raw_size_min": 172,
+      "serialized_field_names": [
+        "m_Enabled",
+        "m_GameObject",
+        "m_Name",
+        "m_Script"
+      ],
+      "status_counts": {
+        "raw+base-typetree": 499
+      }
+    },
+    "SkeletonDataAsset": {
+      "assembly_names": [
+        "spine-unity"
+      ],
+      "object_count": 140,
+      "raw_size_max": 532,
+      "raw_size_min": 140,
+      "serialized_field_names": [
+        "m_Enabled",
+        "m_GameObject",
+        "m_Name",
+        "m_Script"
+      ],
+      "status_counts": {
+        "raw+base-typetree": 140
+      }
+    },
+    "SkillEventTrigger": {
+      "assembly_names": [
+        "Assembly-CSharp"
+      ],
+      "object_count": 457,
+      "raw_size_max": 100,
+      "raw_size_min": 96,
+      "serialized_field_names": [
+        "m_Enabled",
+        "m_GameObject",
+        "m_Name",
+        "m_Script"
+      ],
+      "status_counts": {
+        "raw+base-typetree": 457
+      }
+    },
+    "SpineAtlasAsset": {
+      "assembly_names": [
+        "spine-unity"
+      ],
+      "object_count": 140,
+      "raw_size_max": 132,
+      "raw_size_min": 88,
+      "serialized_field_names": [
+        "m_Enabled",
+        "m_GameObject",
+        "m_Name",
+        "m_Script"
+      ],
+      "status_counts": {
+        "raw+base-typetree": 140
+      }
+    },
+    "UnitView": {
+      "assembly_names": [
+        "Assembly-CSharp"
+      ],
+      "object_count": 138,
+      "raw_size_max": 128,
+      "raw_size_min": 128,
+      "serialized_field_names": [
+        "m_Enabled",
+        "m_GameObject",
+        "m_Name",
+        "m_Script"
+      ],
+      "status_counts": {
+        "raw+base-typetree": 138
+      }
+    }
+  },
+  "format_version": 1,
+  "note": "Only observed base typetree fields and raw byte ranges are reported; custom fields are not fabricated when typetrees are unavailable."
+}

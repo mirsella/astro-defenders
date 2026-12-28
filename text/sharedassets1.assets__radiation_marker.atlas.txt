@@ -1,0 +1,16 @@
+radiation_marker.png
+size:1024,512
+filter:Linear,Linear
+radiation_marker_1
+bounds:2,176,289,289
+radiation_marker_2
+bounds:603,405,60,397
+rotate:90
+radiation_marker_3
+bounds:603,271,193,132
+radiation_marker_4
+bounds:2,2,256,172
+radiation_marker_5
+bounds:293,259,308,206
+radiation_marker_6
+bounds:798,279,193,124
